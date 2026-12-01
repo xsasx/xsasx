@@ -27,7 +27,7 @@ IT-FALK brings together practical infrastructure engineering, open-source softwa
 
 ## Current open-source development
 
-**LaCrosse JeeLink v0.4.0** is in active development using the [PyLaCrosse NG](https://github.com/xsasx/pylacrosse-ng) receiver. The development branch now includes receiver-health diagnostic entities and serial reconnection support in the underlying library. Home Assistant end-to-end testing and physical USB reconnect testing are still pending.
+**[LaCrosse JeeLink v0.4.0-beta.2](https://github.com/xsasx/home-assistant-lacrosse-jeelink/releases/tag/v0.4.0-beta.2)** introduces the exclusive [PyLaCrosse NG](https://github.com/xsasx/pylacrosse-ng) receiver, eight health diagnostics, configurable serial recovery and individual temperature offsets. Clean integration replacement and live Home Assistant startup have been verified; physical USB reconnect and external temperature channel testing remain pending.
 
 The **v0.3.x** maintenance line separately includes the [v0.3.1-beta.2 USB Connectivity fix](https://github.com/xsasx/home-assistant-lacrosse-jeelink/releases/tag/v0.3.1-beta.2).
 
