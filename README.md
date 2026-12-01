@@ -1,16 +1,55 @@
-## Hi there 👋
+<div align="center">
 
-<!--
-**xsasx/xsasx** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+[![IT-FALK – Technology. Infrastructure. Automation.](assets/it-falk-banner.svg)](https://it-falk.de)
 
-Here are some ideas to get you started:
+### Building reliable technology.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Open-source development · IT infrastructure · Smart home automation
+
+[![Website](https://img.shields.io/badge/Website-it--falk.de-168AC4?style=for-the-badge)](https://it-falk.de)
+[![GitHub](https://img.shields.io/badge/GitHub-xsasx-102A43?style=for-the-badge&logo=github)](https://github.com/xsasx)
+
+</div>
+
+## About IT-FALK
+
+IT-FALK brings together practical infrastructure engineering, open-source software and smart home automation. The focus is on reliable, maintainable solutions, real-world deployments and clear technical documentation.
+
+## Featured projects
+
+| Project | Description | Activity |
+| --- | --- | --- |
+| [**CUPS Print Server**](https://github.com/xsasx/home-assistant-cups-print-server) | Printer and print server monitoring for Home Assistant. | [![Stars](https://img.shields.io/github/stars/xsasx/home-assistant-cups-print-server?style=flat-square&color=168AC4)](https://github.com/xsasx/home-assistant-cups-print-server/stargazers) [![Release](https://img.shields.io/github/v/release/xsasx/home-assistant-cups-print-server?style=flat-square&color=102A43)](https://github.com/xsasx/home-assistant-cups-print-server/releases) |
+| [**LaCrosse JeeLink**](https://github.com/xsasx/home-assistant-lacrosse-jeelink) | Wireless LaCrosse / Technoline sensor integration for Home Assistant. | [![Stars](https://img.shields.io/github/stars/xsasx/home-assistant-lacrosse-jeelink?style=flat-square&color=168AC4)](https://github.com/xsasx/home-assistant-lacrosse-jeelink/stargazers) [![Release](https://img.shields.io/github/v/release/xsasx/home-assistant-lacrosse-jeelink?style=flat-square&color=102A43)](https://github.com/xsasx/home-assistant-lacrosse-jeelink/releases) |
+| [**PyLaCrosse NG**](https://github.com/xsasx/pylacrosse-ng) | Python library for wireless sensors with reliable serial communication and recovery. | [![Stars](https://img.shields.io/github/stars/xsasx/pylacrosse-ng?style=flat-square&color=168AC4)](https://github.com/xsasx/pylacrosse-ng/stargazers) [![Release](https://img.shields.io/github/v/release/xsasx/pylacrosse-ng?style=flat-square&color=102A43)](https://github.com/xsasx/pylacrosse-ng/releases) |
+| [**Master Notify – Dashboard Edition**](https://github.com/xsasx/Master-Notify-Dashboard-Edition) | Community fork for centralized notification management. | [![Stars](https://img.shields.io/github/stars/xsasx/Master-Notify-Dashboard-Edition?style=flat-square&color=168AC4)](https://github.com/xsasx/Master-Notify-Dashboard-Edition/stargazers) |
+| [**Schulmanager**](https://github.com/xsasx/Schulmanager-homeassistant) | Community fork for school data integration in Home Assistant. | [![Stars](https://img.shields.io/github/stars/xsasx/Schulmanager-homeassistant?style=flat-square&color=168AC4)](https://github.com/xsasx/Schulmanager-homeassistant/stargazers) |
+
+## Technology & engineering
+
+![Home Assistant](https://img.shields.io/badge/Home%20Assistant-102A43?style=for-the-badge&logo=homeassistant&logoColor=white)
+![Proxmox](https://img.shields.io/badge/Proxmox-102A43?style=for-the-badge&logo=proxmox&logoColor=white)
+![Python](https://img.shields.io/badge/Python-102A43?style=for-the-badge&logo=python&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-102A43?style=for-the-badge&logo=linux&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-102A43?style=for-the-badge&logo=docker&logoColor=white)
+![UniFi](https://img.shields.io/badge/UniFi-102A43?style=for-the-badge&logo=ubiquiti&logoColor=white)
+![MQTT](https://img.shields.io/badge/MQTT-102A43?style=for-the-badge&logo=mqtt&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-102A43?style=for-the-badge&logo=github&logoColor=white)
+
+- **Infrastructure:** virtualization, networking, self-hosting and system reliability.
+- **Automation:** smart home integrations, monitoring and connected workflows.
+- **Open source:** Python libraries, Home Assistant integrations and community collaboration.
+
+## Community
+
+Bug reports, constructive feedback and pull requests are welcome in the respective project repositories.
+
+[Explore all repositories](https://github.com/xsasx?tab=repositories) · [Visit IT-FALK](https://it-falk.de)
+
+---
+
+<div align="center">
+
+**IT-FALK** · Technology. Infrastructure. Automation.
+
+</div>
