@@ -25,6 +25,14 @@ IT-FALK brings together practical infrastructure engineering, open-source softwa
 | [**Master Notify – Dashboard Edition**](https://github.com/xsasx/Master-Notify-Dashboard-Edition) | Community fork for centralized notification management. | [![Stars](https://img.shields.io/github/stars/xsasx/Master-Notify-Dashboard-Edition?style=flat-square&color=168AC4)](https://github.com/xsasx/Master-Notify-Dashboard-Edition/stargazers) |
 | [**Schulmanager**](https://github.com/xsasx/Schulmanager-homeassistant) | Community fork for school data integration in Home Assistant. | [![Stars](https://img.shields.io/github/stars/xsasx/Schulmanager-homeassistant?style=flat-square&color=168AC4)](https://github.com/xsasx/Schulmanager-homeassistant/stargazers) |
 
+## Current open-source development
+
+**LaCrosse JeeLink v0.4.0** is in active development using the [PyLaCrosse NG](https://github.com/xsasx/pylacrosse-ng) receiver. The development branch now includes receiver-health diagnostic entities and serial reconnection support in the underlying library. Home Assistant end-to-end testing and physical USB reconnect testing are still pending.
+
+The **v0.3.x** maintenance line separately includes the [v0.3.1-beta.2 USB Connectivity fix](https://github.com/xsasx/home-assistant-lacrosse-jeelink/releases/tag/v0.3.1-beta.2).
+
+[Follow JeeLink development](https://github.com/xsasx/home-assistant-lacrosse-jeelink/tree/feature/pylacrosse-ng) · [Report an issue](https://github.com/xsasx/home-assistant-lacrosse-jeelink/issues)
+
 ## Technology & engineering
 
 ![Home Assistant](https://img.shields.io/badge/Home%20Assistant-102A43?style=for-the-badge&logo=homeassistant&logoColor=white)
