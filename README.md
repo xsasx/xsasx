@@ -25,6 +25,14 @@ IT-FALK brings together practical infrastructure engineering, open-source softwa
 | [**Master Notify – Dashboard Edition**](https://github.com/xsasx/Master-Notify-Dashboard-Edition) | Community fork for centralized notification management. | [![Stars](https://img.shields.io/github/stars/xsasx/Master-Notify-Dashboard-Edition?style=flat-square&color=168AC4)](https://github.com/xsasx/Master-Notify-Dashboard-Edition/stargazers) |
 | [**Schulmanager**](https://github.com/xsasx/Schulmanager-homeassistant) | Community fork for school data integration in Home Assistant. | [![Stars](https://img.shields.io/github/stars/xsasx/Schulmanager-homeassistant?style=flat-square&color=168AC4)](https://github.com/xsasx/Schulmanager-homeassistant/stargazers) |
 
+## GitHub activity & repository statistics
+
+[![GitHub followers](https://img.shields.io/github/followers/xsasx?style=flat-square&color=168AC4&label=Followers)](https://github.com/xsasx?tab=followers)
+[![Public repositories](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.github.com%2Fusers%2Fxsasx&query=%24.public_repos&label=Public%20repos&color=102A43&style=flat-square)](https://github.com/xsasx?tab=repositories)
+[![GitHub stars](https://img.shields.io/github/stars/xsasx?affiliations=OWNER&style=flat-square&color=168AC4&label=Stars)](https://github.com/xsasx?tab=repositories)
+
+Project star and release badges above are live. Private and unreleased projects are intentionally excluded from the public profile until ready for publication.
+
 ## Current open-source development
 
 **[LaCrosse JeeLink v0.4.0-beta.2](https://github.com/xsasx/home-assistant-lacrosse-jeelink/releases/tag/v0.4.0-beta.2)** introduces the exclusive [PyLaCrosse NG](https://github.com/xsasx/pylacrosse-ng) receiver, eight health diagnostics, configurable serial recovery and individual temperature offsets. Clean integration replacement and live Home Assistant startup have been verified; physical USB reconnect and external temperature channel testing remain pending.
